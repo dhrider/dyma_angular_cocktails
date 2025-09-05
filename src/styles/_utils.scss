@@ -1,0 +1,110 @@
+.flex {
+  display: flex;
+}
+
+.flex-row {
+  flex-direction: row;
+}
+
+.flex-column {
+  flex-direction: column;
+}
+
+.flex-auto {
+  flex: 1 1 auto;
+}
+
+.xs-flex-col {
+  @media screen and (max-width: 820px)  {
+    flex-direction: column;
+  }
+}
+
+.justify-content-center {
+  justify-content: center;
+}
+
+.align-items-center {
+  align-items: center;
+}
+
+.gap-12 {
+  gap: 12px;
+}
+
+.gap-16 {
+  gap: 16px;
+}
+
+.text-sm {
+  font-size: .75rem;
+}
+
+.text-lg {
+  font-size: 1.5rem;
+}
+
+.semi-bold {
+  font-weight: 500;
+}
+
+.bold {
+  font-weight: 700;
+}
+
+.mb-20 {
+  margin-bottom: 20px;
+}
+
+.px-12 {
+  padding-right: 12px;
+  padding-left: 12px;
+}
+
+.py-6 {
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+
+.my-2 {
+  margin-top: 2px;
+  margin-bottom: 2px;
+}
+
+.w-half {
+  width: 50%;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.xs-w-full {
+  @media screen and (max-width: 820px)  {
+    width: 100%;
+  }
+}
+
+.hide {
+  display: none;
+}
+
+.xs-hide {
+  @media screen and (max-width: 820px)  {
+    display: none;
+  }
+}
+
+.xs-show {
+  @media screen and (max-width: 820px)  {
+    display: block;
+  }
+}
+
+.mb-10 {
+  margin-bottom: 10px;
+}
+
+.m-20 {
+  margin: 20px;
+}

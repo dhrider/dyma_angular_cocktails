@@ -1,0 +1,63 @@
+body {
+  font-family: var(--font-family), sans-serif;
+  color: var(--text-color);
+}
+
+.btn {
+  font-weight: 500;
+  border: 0;
+  border-radius: var(--radius);
+  cursor: pointer;
+  padding: 8px 16px;
+  transition: background-color 0.2s;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: var(--dark);
+}
+
+.btn-outline-primary {
+  color: var(--primary);
+  border-color: var(--primary);
+  border: 2px solid var(--primary);
+  background-color: white;
+}
+
+.btn-danger {
+
+}
+
+.btn-success {
+
+}
+
+.text-primary {
+  color: var(--primary);
+}
+
+.card {
+  padding: 24px;
+  border-radius: var(--radius);
+  border: var(--border);
+}
+
+.active-item {
+  background-color: var(--light);
+  color: white;
+  border-radius: var(--radius);
+}
+
+.radius {
+  border-radius: var(--radius);
+}
+
+input {
+  border: 1px solid var(--gray-100);
+  border-radius: 6px;
+  padding: 12px;
+}
